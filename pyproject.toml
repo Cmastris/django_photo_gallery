@@ -6,9 +6,9 @@ readme = "README.md"
 requires-python = ">=3.13.13,<3.14"
 dependencies = [
     "crispy-bootstrap5==2026.3",
-    "django==5.2.17",
+    "django==5.2.18",
     "django-crispy-forms==2.7",
-    "django-imagekit==6.1.0",
+    "django-imagekit==6.1.1",
     "python-dotenv==1.2.3",
 ]
 
