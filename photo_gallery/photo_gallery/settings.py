@@ -58,7 +58,7 @@ SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 # https://docs.djangoproject.com/en/5.2/ref/settings/#debug
-DEBUG = os.environ.get('DJANGO_DEBUG_MODE')
+DEBUG = get_bool_from_env('DJANGO_DEBUG_MODE')
 
 # Security
 # https://docs.djangoproject.com/en/5.2/topics/security/
